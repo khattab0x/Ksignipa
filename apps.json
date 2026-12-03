@@ -4,19 +4,19 @@
   "subtitle": "مصدر تطبيقاتي",
   "apps": [
     {
-      "name": "MyApp",
-      "bundleIdentifier": "com.khattab.myapp",
+      "name": "iStore",
+      "bundleIdentifier": "com.khattab.istore",
       "developerName": "Khattab",
-      "subtitle": "وصف قصير",
-      "localizedDescription": "وصف التطبيق",
-      "iconURL": "https://example.com/icon.png",
+      "subtitle": "متجر تطبيقات",
+      "localizedDescription": "iStore",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/refs/heads/main/istore.png",
       "tintColor": "2D80E4",
       "versions": [
         {
           "version": "1.0",
           "date": "2026-12-03",
-          "downloadURL": "https://github.com/khattab0x/Ksign/releases/download/v1.0/MyApp.ipa",
-          "size": 12345678,
+          "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/v1/iStore.ipa",
+          "size": 3512730,
           "minOSVersion": "15.0"
         }
       ]
