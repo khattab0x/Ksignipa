@@ -21,6 +21,18 @@
         "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3698.jpeg"
       ],
       "size": 7100000
+    },
+    {
+      "name": "Scarlet",
+      "bundleIdentifier": "com.khattab.scarlet",
+      "developerName": "khattab0x",
+      "subtitle": "Scarlet",
+      "version": "2.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Scarlet.ipa/Scarlet.ipa",
+      "localizedDescription": "تطبيق Scarlet بصيغة IPA",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/92a14b73bd8d7737c83c69554714e74956608370/icons/IMG_3699.jpeg",
+      "size": 6200000
     }
   ],
   "news": []
