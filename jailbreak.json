@@ -33,6 +33,18 @@
       "localizedDescription": "تطبيق Scarlet بصيغة IPA",
       "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/92a14b73bd8d7737c83c69554714e74956608370/icons/IMG_3699.jpeg",
       "size": 6200000
+    },
+    {
+      "name": "Osign",
+      "bundleIdentifier": "com.khattab.osign",
+      "developerName": "khattab0x",
+      "subtitle": "لتوقيع التطبيقات",
+      "version": "2.4.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Osign/Osign_2.4.0.ipa",
+      "localizedDescription": "تطبيق Osign لتوقيع التطبيقات.\n\n- أحدث إصدار.\n- مُعرب بشكل كامل (حصرياً من Ksign للجميع).\n\n* لسنا مطورين التطبيق، فقط قمنا بتعريبه.",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/f6075abcf04e79fa76769930eda7f4296162c01a/icons/IMG_3707.jpeg",
+      "size": 16500000
     }
   ],
   "news": []
