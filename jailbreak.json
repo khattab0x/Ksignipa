@@ -45,6 +45,18 @@
       "localizedDescription": "تطبيق Osign لتوقيع التطبيقات.\n\n- أحدث إصدار.\n- مُعرب بشكل كامل (حصرياً من Ksign للجميع).\n\n* لسنا مطورين التطبيق، فقط قمنا بتعريبه.",
       "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/f6075abcf04e79fa76769930eda7f4296162c01a/icons/IMG_3707.jpeg",
       "size": 16500000
+    },
+    {
+      "name": "تطبيق الصافره",
+      "bundleIdentifier": "com.khattab.safara",
+      "developerName": "khattab0x",
+      "subtitle": "تطبيق الصافره",
+      "version": "1.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Scarlet.ipa/default.ipa",
+      "localizedDescription": "تطبيق الصافره بصيغة IPA",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/refs/heads/main/icon.png",
+      "size": 0
     }
   ],
   "news": []
