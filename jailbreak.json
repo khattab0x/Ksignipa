@@ -1,0 +1,27 @@
+{
+  "name": "تطبيقات الجلبريك",
+  "identifier": "com.khattab.ksign.source.jailbreak",
+  "subtitle": "تطبيقات الجلبريك",
+  "description": "مصدر تطبيقات الجلبريك",
+  "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/refs/heads/main/icon.png",
+  "apps": [
+    {
+      "name": "Esign",
+      "bundleIdentifier": "com.khattab.esign",
+      "developerName": "khattab0x",
+      "subtitle": "Esign",
+      "version": "1.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/khattab0x/Ksignipa/releases/download/Esign.ipa/Esign.ipa",
+      "localizedDescription": "تطبيق ESign بصيغة IPA",
+      "iconURL": "https://raw.githubusercontent.com/khattab0x/Ksignipa/ba8467362d5f88f64fc96a4d2c1abae5e1b16d8d/icons/IMG_3695.jpeg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3696.jpeg",
+        "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3697.jpeg",
+        "https://raw.githubusercontent.com/khattab0x/Ksignipa/58f9888abe0f49032d99e41081843f2863823824/Screen/IMG_3698.jpeg"
+      ],
+      "size": 7100000
+    }
+  ],
+  "news": []
+}
